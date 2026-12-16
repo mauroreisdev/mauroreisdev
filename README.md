@@ -106,8 +106,6 @@ const mauro = {
 
 <img src="https://streak-stats.demolab.com?user=mauroreisdev&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=E6EDF3&dates=7D8590&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="Streak" width="80%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mauroreisdev&bg_color=0d1117&color=7d8590&line=39d353&point=2dd4bf&area=true&area_color=39d353&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2030%20dias" alt="Gráfico de atividade" width="100%"/>
-
 </div>
 
 ---
